@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Campus Lost & Found — search, report, and recover lost items like chargers, water bottles, and ID cards on campus.">
+    <title>Campus Lost & Found — Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+        <div class="logo">
+            <h1>Campus Lost & Found🔍</h1>
+        </div>
+        <nav id="main-nav">
+            <ul>
+                <li class="active"><a href="index.html">Home</a></li>
+                <li><a href="items.html">Items</a></li>
+                <li><a href="report.html">Report Items</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">
+                <img src="themes.png" alt="">
+            </button>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">☰</button>
+        </div>
+    </div>
+</div>
+<main class="body">
+    <h2 class="welcome">Welcome to Campus Lost & Found!</h2>
+    <p class="student">Students lose chargers, water bottles, and ID cards every day — and there's no reliable way to find them again. Until now.</p>
+    <form id="search-form" role="search">
+        <input type="search" id="search-input" placeholder="🔍Search for lost items..." class="search-bar" aria-label="Search lost items">
+    </form>
+    <a href="report.html" class="report">Report a Found Item</a>
+    <h2 class="recent">Recently Reported Items</h2>
+    <p class="filter">Click a category to filter items, or use the search above to find something specific.</p>
+  <div class="gridbox">
+    <button class="category-card" data-category="charger">
+        <span class="emoji">🔌</span>
+        <span>Charger</span>
+    </button>
+    <button class="category-card" data-category="idcard">
+        <span class="emoji">🪪</span>
+        <span>ID Card</span>
+    </button>
+    <button class="category-card" data-category="waterbottle">
+        <span class="emoji">🥤</span>
+        <span>Water Bottle</span>
+    </button>
+    <button class="category-card" data-category="headphone">
+        <span class="emoji">🎧</span>
+        <span>Headphone</span>
+    </button>
+    <button class="category-card" data-category="other">
+        <span class="emoji">📦</span>
+        <span>Other Item</span>
+    </button>
+</div>
+<div class="items-grid" id="items-grid"></div>
+<p class="empty-state" id="empty-state" hidden>No items match your search.</p>
+<h3 class="found">Found something? Help a fellow student.</h3>
+<p class="report1">Reporting a found item takes less than a minute. Your small action could save someone's day — and their expensive charger.</p>
+<a href="report.html" class="report2">Report a Found Item Now</a>
+<div class="itemreturn">
+    <div class="stats">
+        <div class="stat"><span class="stat-num" id="items-count">7</span><span class="stat-label">Items Listed</span></div>
+        <div class="stat"><span class="stat-num">5</span><span class="stat-label">Categories</span></div>
+        <div class="stat"><span class="stat-num">6</span><span class="stat-label">Campus Locations</span></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Student Run</span></div>
+    </div>
+</div>
+</main>
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-about">
+            <a href="index.html" class="footer-brand">
+                <span class="footer-logo" aria-hidden="true">🔍</span>
+                <span>Campus Lost &amp; Found</span>
+            </a>
+            <p class="footer-desc">A student-built platform to help our campus community reunite with their lost belongings. Simple, searchable, and free.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="items.html">Browse All Items</a></li>
+                <li><a href="report.html">Report Found Item</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Categories</h4>
+            <ul>
+                <li><a href="items.html?category=charger">🔌 Chargers</a></li>
+                <li><a href="items.html?category=waterbottle">🧴 Water Bottles</a></li>
+                <li><a href="items.html?category=idcard">🪪 ID Cards</a></li>
+                <li><a href="items.html?category=other">🧥 Jackets</a></li>
+                <li><a href="items.html?category=other">📦 Other</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Connect</h4>
+            <ul>
+                <li><a href="mailto:lostfound@campus.edu">lostfound@campus.edu</a></li>
+                <li>Main Office: (+855) 123-4567</li>
+                <li><strong>Student Union Building, Room 204</strong></li>
+                <li><strong>Mon–Fri: 8am–6pm</strong></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>Built by students, for students. | Icons from Unicode. | Fonts: Poppins &amp; Inter via Google Fonts.</p>
+        <p>© 2026 Campus Lost &amp; Found. All rights reserved.</p>
+    </div>
+</footer>
+<script src="theme.js"></script>
+<script src="index.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>
